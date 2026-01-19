@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Utkala Restaurant | Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<script src="script.js"></script>
+</body>
+
+</html>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+        <div class="logo">
+            <span class="brand-main">Utkala</span>
+            <span class="brand-sub">Restaurant</span>
+        </div>
+
+        <!-- Floating Punch Line -->
+        <div class="marquee-container">
+            <p class="marquee-text">
+                🍽️ Welcome to Utkala Restaurant — Taste the Tradition, Feel the Comfort, Enjoy Every Bite 🍛
+            </p>
+        </div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+    <main id="menu">
+
+        <!-- Filter Bar -->
+        <div class="filter-bar">
+            <button class="active" onclick="filterMenu('all', this)">All</button>
+            <button onclick="filterMenu('starters', this)">Starters</button>
+            <button onclick="filterMenu('main', this)">Main Course</button>
+            <button onclick="filterMenu('desserts', this)">Desserts</button>
+            <button onclick="filterMenu('beverages', this)">Beverages</button>
+        </div>
+
+        <!-- ================= MENU ITEMS ================= -->
+        <div class="menu-container">
+
+            <!-- STARTERS -->
+            <div class="menu-item starters">
+                <img src="garlic bread.jpg.jpeg" alt="Garlic Bread">
+                <h3>Garlic Bread</h3>
+                <p>Toasted bread with garlic butter</p>
+                <span>₹149</span>
+                <button onclick="addToCart('Garlic Bread', 149)">Add</button>
+            </div>
+
+            <div class="menu-item starters">
+                <img src="chicken wings .jpg.jpeg" alt="Chicken Wings">
+                <h3>Chicken Wings</h3>
+                <p>Spicy grilled chicken wings</p>
+                <span>₹249</span>
+                <button onclick="addToCart('Chicken Wings', 249)">Add</button>
+            </div>
+
+            <div class="menu-item starters">
+                <img src="panner tikka.jpg.jpeg" alt="Paneer Tikka">
+                <h3>Paneer Tikka</h3>
+                <p>Grilled paneer with Indian spices</p>
+                <span>₹279</span>
+                <button onclick="addToCart('Paneer Tikka', 279)">Add</button>
+            </div>
+
+            <div class="menu-item starters">
+                <img src="chicken pokoda.jpg.jpeg" alt="Chicken Pakora">
+                <h3>Chicken Pakora</h3>
+                <p>Crispy fried chicken fritters</p>
+                <span>₹299</span>
+                <button onclick="addToCart('Chicken Pakora', 299)">Add</button>
+            </div>
+
+            <!-- MAIN COURSE -->
+            <div class="menu-item main">
+                <img src="margarita pizza.jpg.jpeg" alt="Margherita Pizza">
+                <h3>Margherita Pizza</h3>
+                <p>Classic cheese & tomato pizza</p>
+                <span>₹399</span>
+                <button onclick="addToCart('Pizza', 399)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="butter chicken.jpg.jpeg" alt="Butter Chicken">
+                <h3>Butter Chicken</h3>
+                <p>Creamy curry with rice</p>
+                <span>₹499</span>
+                <button onclick="addToCart('Butter Chicken', 499)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="veg thali.jpg.jpeg" alt="Veg Thali">
+                <h3>Veg Thali</h3>
+                <p>Dal, sabji, rice, roti, curd</p>
+                <span>₹349</span>
+                <button onclick="addToCart('Veg Thali', 349)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="non veg thali.jpg.jpeg" alt="Non Veg Thali">
+                <h3>Non-Veg Thali</h3>
+                <p>Chicken curry, rice, roti</p>
+                <span>₹449</span>
+                <button onclick="addToCart('Non Veg Thali', 449)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="chicken biriyani.jpg.jpeg" alt="Chicken Biryani">
+                <h3>Hyderabadi Chicken Biryani</h3>
+                <p>Slow cooked aromatic rice</p>
+                <span>₹399</span>
+                <button onclick="addToCart('Biryani', 399)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="butter naan.jpg.jpeg" alt="Butter Naan">
+                <h3>Butter Naan</h3>
+                <p>Soft tandoor baked bread</p>
+                <span>₹59</span>
+                <button onclick="addToCart('Naan', 59)">Add</button>
+            </div>
+
+            <div class="menu-item main">
+                <img src="lachha paratha .jpg.jpeg" alt="Laccha Paratha">
+                <h3>Laccha Paratha</h3>
+                <p>Multi-layered crispy paratha</p>
+                <span>₹69</span>
+                <button onclick="addToCart('Laccha Paratha', 69)">Add</button>
+            </div>
+
+            <!-- DESSERTS -->
+            <div class="menu-item desserts">
+                <img src="chocolava cake.jpg.jpeg" alt="Chocolate Lava Cake">
+                <h3>Chocolate Lava Cake</h3>
+                <p>Warm cake with molten center</p>
+                <span>₹199</span>
+                <button onclick="addToCart('Lava Cake', 199)">Add</button>
+            </div>
+
+            <div class="menu-item desserts">
+                <img src="icecream.jpg.jpeg" alt="Ice Cream">
+                <h3>Ice Cream Sundae</h3>
+                <p>Vanilla ice cream with toppings</p>
+                <span>₹149</span>
+                <button onclick="addToCart('Ice Cream', 149)">Add</button>
+            </div>
+
+            <!-- BEVERAGES -->
+            <div class="menu-item beverages">
+                <img src="fresh lime soda.jpg.jpeg" alt="Fresh Lime Soda">
+                <h3>Fresh Lime Soda</h3>
+                <p>Refreshing summer drink</p>
+                <span>₹99</span>
+                <button onclick="addToCart('Lime Soda', 99)">Add</button>
+            </div>
+
+            <div class="menu-item beverages">
+                <img src="ice coffee.jpg.jpeg" alt="Iced Coffee">
+                <h3>Iced Coffee</h3>
+                <p>Chilled brewed coffee</p>
+                <span>₹129</span>
+                <button onclick="addToCart('Iced Coffee', 129)">Add</button>
+            </div>
+
+        </div>
+    </main>
+
+
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <p>Powered By <span class="site-name">utkala restaurant.com</span></p>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <!-- BRAND LOGO -->
+        <div class="footer-brand">
+            <img src="utkala restraunt.jpeg" alt="Utkala Restaurant Logo">
+            <p>Taste the Tradition of Odisha</p>
+        </div>
+
+        <div class="footer-container">
+
+            <!-- QUICK LINKS -->
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li>About Us</li>
+                    <li>Our Process</li>
+                    <li>CSR Activities</li>
+                    <li>Recipes</li>
+                    <li>Offices</li>
+                    <li>Retail Stores & Restaurants</li>
+                    <li>Store Locator</li>
+                </ul>
+            </div>
+
+            <!-- OUR SERVICES -->
+            <div class="footer-column">
+                <h3>Our Services</h3>
+                <ul>
+                    <li>Bulk Orders</li>
+                    <li>Careers</li>
+                    <li>Contact Us</li>
+                </ul>
+            </div>
+
+            <!-- VIDEOS -->
+            <div class="footer-column">
+                <h3>Videos</h3>
+                <ul>
+                    <li>Brand Videos</li>
+                    <li>Recipe Videos</li>
+                </ul>
+            </div>
+
+            <!-- OUR POLICIES -->
+            <div class="footer-column">
+                <h3>Our Policies</h3>
+                <ul>
+                    <li>Cancellation & Refund</li>
+                    <li>Shipping</li>
+                    <li>Payments</li>
+                    <li>Terms & Conditions</li>
+                    <li>Privacy Policy</li>
+                    <li>Quality Assurance</li>
+                    <li>Certification & Accolades</li>
+                </ul>
+            </div>
+
+            <!-- REACH US -->
+            <div class="footer-column">
+                <h3>Reach Us</h3>
+                <p>📧 utkalarestaurant@gmail.com</p>
+                <p>📞 +91 712-277945</p>
+                <p>⏰ 10:00 AM – 6:00 PM</p>
+            </div>
+
+            <!-- PAYMENT -->
+            <div class="footer-column">
+                <h3>Payment Secured By</h3>
+                <div class="payment-icons">
+                    <img src="WhatsApp Image 2026-01-18 at 12.38.33 PM.jpeg" alt="American Express">
+                    <img src="WhatsApp Image 2026-01-18 at 12.31.45 PM.jpeg" alt="Visa">
+                    <img src="master card.jpeg" alt="Mastercard">
+                    <img src="icic bank.jpeg" alt="Net Banking">
+                </div>
+            </div>
+
+            <!-- FOLLOW US -->
+            <div class="footer-column">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <img src=" facebook.jpeg" alt="Facebook">
+                    <img src="insta.jpeg" alt="Instagram">
+                    <img src="twiter x.jpeg" alt="Twitter">
+                    <img src="youtube.jpeg" alt="YouTube">
+                </div>
+            </div>
+
+        </div>
+
+        <!-- BOTTOM FOOTER -->
+        <div class="footer-bottom">
+            <p>📍 Ground Floor, Subrata Sarkar Rd, near Sterling Puri, Puri, Odisha</p>
+            <p>© 2026 Utkala Restaurant. All Rights Reserved.</p>
+            <p>Powered By <strong>Utkala Odisha</strong></p>
+        </div>
+
+    </footer>

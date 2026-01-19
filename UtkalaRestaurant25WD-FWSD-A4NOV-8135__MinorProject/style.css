@@ -1,0 +1,264 @@
+/* ================= GLOBAL RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: #fafafa;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    background: linear-gradient(135deg, #1e1e1e, #2c2c2c);
+    color: #fff;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+
+/* LOGO */
+
+.logo {
+    margin-bottom: 10px;
+}
+
+.brand-main {
+    display: block;
+    font-size: 44px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    color: #ffb703;
+}
+
+.brand-sub {
+    font-size: 14px;
+    letter-spacing: 6px;
+    color: #ddd;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    margin-top: 12px;
+}
+
+nav a {
+    color: #ffb703;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fff;
+}
+
+
+/* MARQUEE */
+
+.marquee-container {
+    overflow: hidden;
+    margin: 12px 0;
+}
+
+.marquee-text {
+    white-space: nowrap;
+    animation: slide 14s linear infinite;
+    font-size: 15px;
+}
+
+@keyframes slide {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+
+/* ================= FILTER BAR ================= */
+
+.filter-bar {
+    text-align: center;
+    margin: 30px 10px;
+}
+
+.filter-bar button {
+    padding: 10px 22px;
+    margin: 6px;
+    border: none;
+    border-radius: 30px;
+    background: #ffb703;
+    color: #1e1e1e;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.filter-bar button:hover,
+.filter-bar button.active {
+    background: #1e1e1e;
+    color: #ffb703;
+}
+
+
+/* ================= MENU ================= */
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+.menu-item {
+    background: #fff;
+    border-radius: 15px;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.18);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.menu-item h3 {
+    font-size: 18px;
+    margin-bottom: 6px;
+    color: #1e1e1e;
+}
+
+.menu-item p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.menu-item span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #c39520;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.menu-item button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #1e1e1e;
+    color: #ffb703;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-item button:hover {
+    background: #ffb703;
+    color: #1e1e1e;
+}
+
+
+/* ================= FOOTER ================= */
+
+.footer {
+    background: #1e1e1e;
+    color: #ddd;
+    padding: 40px 20px 20px;
+}
+
+.footer-brand {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.footer-brand img {
+    height: 60px;
+    margin-bottom: 8px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.footer-column h3 {
+    color: #ffb703;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.footer-column ul {
+    list-style: none;
+}
+
+.footer-column li {
+    font-size: 14px;
+    margin-bottom: 8px;
+    cursor: pointer;
+}
+
+.footer-column li:hover {
+    color: #ffb703;
+}
+
+.payment-icons img,
+.social-icons img {
+    height: 28px;
+    margin: 5px;
+    transition: transform 0.3s;
+    cursor: pointer;
+}
+
+.payment-icons img:hover,
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    border-top: 1px solid #444;
+    margin-top: 25px;
+    padding-top: 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #aaa;
+}
+
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 600px) {
+    .brand-main {
+        font-size: 32px;
+        letter-spacing: 2px;
+    }
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+    .menu-item img {
+        height: 150px;
+    }
+}
